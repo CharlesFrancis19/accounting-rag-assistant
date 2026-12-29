@@ -1,0 +1,4 @@
+# Optional upgrades. The app auto-detects these at runtime and falls
+# back to TF-IDF embeddings + the in-memory store when they are absent.
+sentence-transformers==3.3.1
+faiss-cpu==1.9.0.post1
